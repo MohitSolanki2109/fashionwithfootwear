@@ -1,0 +1,126 @@
+WORKBOOK FLOW
+
+Note: Date is compulsory in every phase.
+
+1) Requirement Gathering
+
+Date: 15 June 2026
+
+We discussed the basic idea of the website and decided to develop an online footwear shopping system. The main purpose of the project was to create a platform where customers can browse products, choose categories, view details, and place orders online without visiting the physical store. The system would provide a smooth shopping experience and help the business manage sales in a digital way.
+
+We also decided that the project would contain both customer and admin modules. The customer section would include registration, login, product browsing, cart management, wishlist, checkout, profile management, and order history. The admin section would include login, dashboard, product management, category management, and order management. This plan made the project scope clear and helped us understand what features were essential for the final system.
+
+Note for workbook: After this section, draw a small requirement list or flow chart showing the customer and admin modules. Write the diagram below this requirement gathering part.
+
+We listed the main customer requirements in detail. Customers should be able to create accounts, log in to the website, view product listings, filter products by category, add items to the cart, and save products in the wishlist. The system should also provide secure sessions and user-friendly navigation so that customers can complete the buying process with minimal confusion.
+
+For the admin side, we decided that the owner should be able to add new products, update existing product information, remove outdated items, and manage categories. Admin users should also be able to see and update orders, track payment status, and maintain the stock level of products. These requirements were important because the website was not only for shopping but also for business operations.
+
+
+
+We defined the quality requirements for the project to ensure that the website is simple, practical, and reliable. The application should be responsive, easy to use, and compatible with a local XAMPP setup. We also decided that the project should use secure database operations, validation for form inputs, and session-based login protection for restricted pages.
+
+We discussed the need for a clean interface, accurate product details, and proper handling of invalid or empty input. These quality parameters were included to make the system more professional and manageable. The aim was to create a website that works smoothly, is easy to maintain, and can be clearly explained in the final documentation and viva.
+
+2) Analysis
+
+Date: 22 June 2026
+
+We divided the project into different modules so that the review and implementation process would be simpler. The customer module included product browsing, category selection, cart, wishlist, checkout, payment, profile management, and order history. The admin module included dashboard, product management, order management, category management, and stock control.
+
+This analysis helped us understand the relationship between the front-end and the database. We traced the main customer flow as login, browse products, add to cart, checkout, and place order. The admin flow included login, product updates, category management, and order processing. This step made the overall project structure more organized before actual coding began.
+
+Note for workbook: After this analysis section, draw a simple system flow or module diagram showing the working of customer and admin modules.
+
+We selected the technologies and tools to be used in the project. PHP was chosen as the backend language because it supports server-side logic efficiently. MySQL was selected for database management, while HTML, CSS, Bootstrap, and JavaScript were used for the front end to create a user-friendly interface.
+
+We also discussed the use of XAMPP as the local development environment and PDO prepared statements for secure database access. Razorpay test mode would be used for payment simulation in the project. This technical analysis helped us ensure that the project could be implemented with the available resources and technology stack.
+
+
+We identified the main database tables and the data they would store. The project would include tables for users, categories, products, wishlist, cart items, orders, and order items. These tables would help manage customer details, product information, order records, cart activity, and wish list entries in a structured way.
+
+We also performed a feasibility analysis to check whether the project was practical and suitable for the planned timeline. The system was found to be feasible in terms of technical, economic, and operational requirements. The project used open-source tools and a local server with simple setup, which made it suitable for academic development and demonstration.
+
+
+This stage focused on problem definition. The existing manual shopping process was slow and frustrating because customers had to visit the store physically to check products, compare prices, and place orders. For business owners, maintaining stock, customer records, and order data manually increased the chance of mistakes and delays.
+
+The objective of our project was to reduce these issues by creating a digital shopping platform. We wanted to provide a simple and organized way for customers to search products, place orders, and track their purchases online, while letting the admin manage business activities more efficiently from a single dashboard.
+
+
+We defined the system scope and divided the work into modules for easier implementation. The customer side would include the home page, product listing pages, category pages, product detail pages, cart, wishlist, checkout, profile management, and order history. The admin side would include login, product management, category management, order management, and stock updates.
+
+The work was divided into several development sections so that the system could be built step by step. This included admin foundation, product and category modules, storefront development, cart and checkout systems, and final integration. The module division helped prevent confusion and made it easier to track progress during the project lifecycle.
+
+We prepared the project synopsis based on the project idea, objectives, scope, modules, and planned workflow. The synopsis included a brief explanation of the problem, the solution, the technology stack, and the importance of the footwear e-commerce system. It also described how the project would be organized between customer and admin functionalities.
+
+We reviewed the synopsis carefully to ensure it included all major project aspects. The final document was prepared in a format that matched academic project requirements and emphasized the practical purpose of the system.
+
+
+We submitted the synopsis and received approval to continue the project. This was the first official project meeting and it confirmed that the project's concept, objectives, and scope were acceptable. The approval encouraged us to continue with the design and implementation in the same sequence as the SDLC process.
+
+We also decided to maintain proper documentation and keep a structured workbook for each major phase of the project. This step was important because the project had to show clear planning, analysis, design, and implementation progress in a logical order.
+
+3) Design
+
+Date: 6 July 2026
+
+After approval, we moved to the design phase and planned the complete structure of the application. We designed the customer flow and admin flow separately to make sure both sections were easy to understand and implement. The system design included product browsing, cart management, order processing, and admin operations in a well-organized structure.
+
+We also planned the database architecture and the relationship between the main tables. The design phase was important because it ensured the project would be consistent, scalable, and easier to code with fewer errors. This was the stage where we translated the analysis results into a practical system design.
+
+Note for workbook: This is the correct place to draw the ER diagram and the DFD diagram. Draw the ER diagram after explaining the database relationships, and draw the DFD diagram after the system flow explanation.
+
+We planned the ER diagram based on the database tables. The main entities identified in the system were users, categories, products, wishlist, cart items, orders, and order items. Each entity had its own role and was connected to other entities through logical relationships.
+
+For example, one user can place many orders, one order can have many order items, and one category can contain many products. These relationships were carefully considered to maintain consistency and avoid broken data links. The ER diagram helped us define the database structure clearly before implementation began.
+
+
+We prepared the DFD to represent the data flow inside the system. The diagram explained how a customer moves from registration or login to product listing, cart action, checkout, payment, and final order completion. It also included admin-side actions such as managing products, categories, and orders.
+
+The DFD was useful because it visually described how data enters the system, where it is processed, and where it is stored. This made the application logic easier to explain in the project report and also helped us verify that all important functions were included in the design.
+
+
+We reviewed the final design after planning the ER diagram and DFD. At this stage, the project flow and database relationships were checked to ensure no important module was missing. The design review focused on login processes, product browsing, cart operations, checkout, payment, and admin functions.
+
+The final design was approved for implementation because it covered both the customer and admin processes. The review also confirmed that the database schema and system flow matched the project objectives and requirements defined earlier.
+
+
+We finalized the page structure and navigation design for the website. The layout included the home page, product listings, category pages, product detail pages, cart page, checkout page, order history page, profile page, and admin pages. We used Bootstrap to make the design responsive and visually consistent across different screen sizes.
+
+The interface was designed to be simple and professional. Product images, pricing, categories, and action buttons were organized clearly so that users could move through the store without confusion. This design ensured a better customer experience and a cleaner admin workspace.
+
+
+We defined security and workflow rules for the project. The system would not allow empty cart checkout, invalid login attempts, or unauthorized access to admin pages. Order placement and stock updates were designed to be checked carefully before the transaction was completed. This ensured that the system would behave logically and safely.
+
+We also finalized the validation strategy for forms, prepared statements for database queries, and image-upload checks for product and profile images. These decisions made the system more secure, manageable, and professional as a real-world web application.
+
+4) Data Dictionary
+
+Date: 12 July 2026
+
+Table Name: users
+Description: This table stores customer data such as username, email, password, profile image, and account creation details. It is the main table for user authentication and profile management.
+
+Table Name: categories
+Description: This table stores categories such as sneakers, sports shoes, formal shoes, and other footwear segments. It also keeps category descriptions and parent-child information when hierarchical categories are used.
+
+Table Name: products
+Description: This table stores each product's name, price, stock, image, description, category reference, and active or featured status. It is the core table for the product catalog and storefront display.
+
+Table Name: wishlist
+Description: This table stores products saved by a user for later purchase. It helps users keep track of items they are interested in without immediately placing an order.
+
+Table Name: cart_items
+Description: This table stores products added to a user's cart, including the quantity of each product and the time of update. It tracks active cart records and helps calculate the total bill during checkout.
+
+Table Name: orders
+Description: This table stores customer order details such as order status, payment status, total amount, shipping address, and payment method. It is used to manage the complete ordering process.
+
+Table Name: order_items
+Description: This table stores the products contained in each order along with quantity and unit price. It creates a detailed record of what was purchased in every order.
+
+The data dictionary explains the purpose of each table and the role it plays in the project. It helps us understand how information is stored, linked, and used throughout the online shopping system. This section is especially important for database design documentation because it makes the project easier to understand, maintain, and present during viva or final review.
+
+Note for workbook: Write the data dictionary in this section after the design diagrams. Use a proper table format with Table Name, Columns, Data Type, and Description.
+
+The project design is also supported by clear naming conventions, logical table relationships, and a strong link between the front-end interface and backend database. These elements improve the quality of the documentation and make the development process more systematic and easier to follow.

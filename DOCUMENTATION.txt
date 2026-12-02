@@ -1,0 +1,167 @@
+DOCUMENTATION FOR FASHION WITH FOOTWEAR - E-COMMERCE WEBSITE
+
+
+1. INTRODUCTION AND OBJECTIVE OF THE PROJECT
+
+Fashion with Footwear is an online e-commerce website designed for customers who want to buy footwear in a simple and convenient way. The project provides a digital platform where users can browse different types of shoes, view product details, search products, add items to the cart, save favourite products in the wishlist, and complete their purchase through checkout. The website is built around a real shopping flow so that the experience feels close to a practical online store. It is useful for a small footwear business that wants to sell products online without depending only on physical shop visits.
+
+The system is divided into important modules that work together to make the project complete and functional. The customer side includes registration, login, product browsing, categories, cart, wishlist, checkout, order history, and profile management. The admin side includes product management, category management, and order management. In short, the project covers both the shopping experience for customers and the operational side for the business owner. This makes the website more than just a catalog; it becomes a complete online retail platform for footwear.
+
+The main objective of the project is to create an easy, user-friendly, and efficient online shopping system for footwear products. The aim is to reduce the dependency on manual selling methods and allow customers to shop from anywhere using a web browser. Another important objective is to provide store administrators with a simple dashboard to manage products, track orders, and control stock in a better way. Through this system, the project aims to improve accessibility, save time, reduce manual errors, and give a realistic digital shopping experience to both users and the admin.
+
+
+2. SYSTEM ANALYSIS
+
+The system analysis explains the working of the project, the existing problem, and the overall feasibility of the application before it is developed. In this project, the main issue was the traditional method of shopping, where customers had to visit the shop physically to look at the products and place orders. This process was time-consuming, uncomfortable, and limited by shop timing and location. The project was designed to solve this by creating an online platform where customers can shop at any time from home or office.
+
+2.1 Problem Definition
+
+The primary problem in the current manual shopping process is that customers must physically visit the store to check product availability, compare prices, and place orders. For small businesses, this also creates several difficulties in managing stock, product records, customer data, and order tracking. When sales are handled manually, there is a greater chance of mistakes, delayed order processing, and poor customer service. This project addresses these issues by introducing a structured online shopping system that stores product details in a database and handles customer requests through an organized web interface.
+
+2.2 Feasibility Study
+
+The feasibility study helps to determine whether the project is practical and useful in terms of technical, economic, and operational requirements. The system is technically feasible because it uses common web technologies that are open source and easy to implement in a local environment. The project does not require a highly advanced or expensive infrastructure, which makes it suitable for academic and small-scale deployment.
+
+Technical Feasibility: The system works on a standard web setup with a local server and database. The minimum hardware requirement includes a normal desktop or laptop with at least 4 GB RAM, a dual-core processor, and sufficient storage space for project files, database data, and images. The software requirements include XAMPP or any PHP-compatible local server, MySQL database, a web browser, and a code editor such as Visual Studio Code. The project also uses PHP for backend logic, MySQL for data storage, HTML, CSS, Bootstrap, and JavaScript for the user interface, and Razorpay test mode for payment simulation.
+
+Tools and Technology Used: The project is built with PHP as the server-side language, MySQL as the database management system, and HTML, CSS, Bootstrap, and JavaScript for front-end design and user interaction. XAMPP is used to run the application locally. PDO is used for database communication, and Razorpay is used for test payment integration. These tools are reliable, widely used, and well-suited for a small e-commerce project. They also make the application simple to understand, modify, and maintain.
+
+Economic Feasibility: The project is economically feasible because the main technologies used are open-source and affordable. There are no heavy licensing requirements, and the project can be developed and tested using freely available software. For a student project or small business prototype, this is a practical and cost-effective approach. The overall cost remains low because the system does not require a large team, expensive server infrastructure, or commercial software licenses.
+
+Operational Feasibility: The system is operationally feasible because it is easy to use for both customers and administrators. Customers can register, browse products, add to cart, and place orders without needing technical knowledge. Admin users can manage products, category data, and order status through a simple interface. The project is also easy to maintain because its structure is clear and the database schema is designed with logical tables for users, categories, products, orders, and cart items. This makes it a practical solution for small-scale online footwear selling.
+
+2.3 System Design
+
+System design is the process of planning how the project will work before implementation. In this project, the design includes a Data Flow Diagram (DFD) and an Entity Relationship (ER) diagram. These diagrams help to understand the flow of information and how different data entities are connected in the system.
+
+The DFD explains how data moves in the system. A customer begins by visiting the website, browsing products, and selecting categories. After that, the customer adds products to the cart and proceeds to checkout. The system verifies stock, stores customer information, processes payment, and creates an order. The admin then receives the order details and updates the order status. This flow shows how information moves between the user, the application, and the database. The DFD is helpful for understanding the logic of the system and the relationship between the user actions and the backend process.
+
+The ER diagram shows the structure of the database and the connection between various tables. It represents real-world relationships such as one user having many orders, one order containing many order items, one category containing many products, and one product being present in multiple carts or wishlists. The ER diagram makes it easier to understand the database design, data dependencies, and integrity between tables. For creating these diagrams, common tools such as Draw.io, Lucidchart, and Microsoft Visio can be used. These tools are suitable for designing professional-quality DFDs and ER diagrams in academic projects.
+
+The structure of the DFD is usually represented in levels: the first level shows major processes such as registration, product management, cart management, checkout, and order processing. The ER diagram, on the other hand, focuses on entities and their key relationships. In this project, the main entities are users, categories, products, cart items, wishlist, orders, and order items. This structure helps in building a database that is organized, consistent, and easy to query.
+
+
+3. DATA DICTIONARY
+
+The data dictionary contains the details of the database tables used in the project. It explains each column, its data type, constraints, and purpose so that the database design is easier to understand and maintain.
+
+Table Name: users
+Column Name: id | Data Type: INT UNSIGNED | Constraint: PRIMARY KEY, AUTO_INCREMENT | Description: Unique user identity.
+Column Name: username | Data Type: VARCHAR(50) | Constraint: NOT NULL, UNIQUE | Description: User login name.
+Column Name: email | Data Type: VARCHAR(120) | Constraint: NOT NULL, UNIQUE | Description: Email address for login and contact.
+Column Name: password | Data Type: VARCHAR(255) | Constraint: NOT NULL | Description: Hash value of user password for security.
+Column Name: profile_pic | Data Type: VARCHAR(255) | Constraint: DEFAULT NULL | Description: File name or path of the user profile image.
+Column Name: created_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP | Description: Time when the user account was created.
+Column Name: updated_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP | Description: Last update time of the user record.
+
+Table Name: categories
+Column Name: id | Data Type: INT UNSIGNED | Constraint: PRIMARY KEY, AUTO_INCREMENT | Description: Unique category ID.
+Column Name: parent_id | Data Type: INT UNSIGNED | Constraint: DEFAULT NULL, FOREIGN KEY | Description: Parent category reference for hierarchical categories.
+Column Name: name | Data Type: VARCHAR(120) | Constraint: NOT NULL | Description: Category name such as Sneakers or Formal Shoes.
+Column Name: slug | Data Type: VARCHAR(150) | Constraint: NOT NULL, UNIQUE | Description: URL-friendly category name.
+Column Name: description | Data Type: TEXT | Constraint: DEFAULT NULL | Description: Category description.
+Column Name: image | Data Type: VARCHAR(255) | Constraint: DEFAULT NULL | Description: Category image path.
+Column Name: created_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP | Description: Category creation date.
+Column Name: updated_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP | Description: Latest update date.
+
+Table Name: products
+Column Name: id | Data Type: INT UNSIGNED | Constraint: PRIMARY KEY, AUTO_INCREMENT | Description: Unique product ID.
+Column Name: category_id | Data Type: INT UNSIGNED | Constraint: FOREIGN KEY, DEFAULT NULL | Description: Category to which the product belongs.
+Column Name: name | Data Type: VARCHAR(180) | Constraint: NOT NULL | Description: Product name.
+Column Name: slug | Data Type: VARCHAR(200) | Constraint: NOT NULL, UNIQUE | Description: Product URL slug.
+Column Name: description | Data Type: TEXT | Constraint: DEFAULT NULL | Description: Product information and features.
+Column Name: price | Data Type: DECIMAL(10,2) | Constraint: NOT NULL, DEFAULT 0.00 | Description: Selling price of the product.
+Column Name: stock | Data Type: INT UNSIGNED | Constraint: NOT NULL, DEFAULT 0 | Description: Available product quantity.
+Column Name: image | Data Type: VARCHAR(255) | Constraint: DEFAULT NULL | Description: Product image path.
+Column Name: is_featured | Data Type: TINYINT(1) | Constraint: DEFAULT 0 | Description: Marks featured products.
+Column Name: is_active | Data Type: TINYINT(1) | Constraint: DEFAULT 1 | Description: Shows whether the product is available for customers.
+Column Name: created_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP | Description: Product entry time.
+Column Name: updated_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP | Description: Product update time.
+
+Table Name: wishlist
+Column Name: id | Data Type: INT UNSIGNED | Constraint: PRIMARY KEY, AUTO_INCREMENT | Description: Unique wishlist entry.
+Column Name: user_id | Data Type: INT UNSIGNED | Constraint: NOT NULL, FOREIGN KEY | Description: User who saved the product.
+Column Name: product_id | Data Type: INT UNSIGNED | Constraint: NOT NULL, FOREIGN KEY | Description: Saved product reference.
+Column Name: created_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP | Description: Time when the product was saved.
+
+Table Name: cart_items
+Column Name: id | Data Type: INT UNSIGNED | Constraint: PRIMARY KEY, AUTO_INCREMENT | Description: Unique cart item ID.
+Column Name: user_id | Data Type: INT UNSIGNED | Constraint: NOT NULL, FOREIGN KEY | Description: User who owns the cart.
+Column Name: product_id | Data Type: INT UNSIGNED | Constraint: NOT NULL, FOREIGN KEY | Description: Product added to the cart.
+Column Name: quantity | Data Type: INT UNSIGNED | Constraint: NOT NULL, DEFAULT 1 | Description: Number of units selected.
+Column Name: created_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP | Description: Cart item creation time.
+Column Name: updated_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP | Description: Last quantity update time.
+
+Table Name: orders
+Column Name: id | Data Type: INT UNSIGNED | Constraint: PRIMARY KEY, AUTO_INCREMENT | Description: Unique order ID.
+Column Name: user_id | Data Type: INT UNSIGNED | Constraint: NOT NULL, FOREIGN KEY | Description: User who placed the order.
+Column Name: status | Data Type: ENUM('pending','processing','completed','cancelled') | Constraint: NOT NULL, DEFAULT 'pending' | Description: Current order status.
+Column Name: payment_status | Data Type: ENUM('pending','paid','failed','refunded') | Constraint: NOT NULL, DEFAULT 'pending' | Description: Payment status of the order.
+Column Name: total | Data Type: DECIMAL(10,2) | Constraint: NOT NULL, DEFAULT 0.00 | Description: Total amount of the order.
+Column Name: shipping_method | Data Type: VARCHAR(60) | Constraint: DEFAULT NULL | Description: Delivery option selected by the customer.
+Column Name: shipping_fee | Data Type: DECIMAL(10,2) | Constraint: NOT NULL, DEFAULT 0.00 | Description: Delivery charge.
+Column Name: payment_method | Data Type: VARCHAR(60) | Constraint: DEFAULT NULL | Description: Payment mode selected by the customer.
+Column Name: order_notes | Data Type: TEXT | Constraint: DEFAULT NULL | Description: Additional order notes or instructions.
+Column Name: shipping_name | Data Type: VARCHAR(150) | Constraint: DEFAULT NULL | Description: Recipient name for shipping.
+Column Name: shipping_phone | Data Type: VARCHAR(25) | Constraint: DEFAULT NULL | Description: Shipping contact number.
+Column Name: shipping_address | Data Type: TEXT | Constraint: DEFAULT NULL | Description: Customer delivery address.
+Column Name: created_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP | Description: Order date and time.
+Column Name: updated_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP | Description: Last update of order information.
+
+Table Name: order_items
+Column Name: id | Data Type: INT UNSIGNED | Constraint: PRIMARY KEY, AUTO_INCREMENT | Description: Unique order item record.
+Column Name: order_id | Data Type: INT UNSIGNED | Constraint: NOT NULL, FOREIGN KEY | Description: Related order reference.
+Column Name: product_id | Data Type: INT UNSIGNED | Constraint: NOT NULL, FOREIGN KEY | Description: Product purchased in the order.
+Column Name: quantity | Data Type: INT UNSIGNED | Constraint: NOT NULL | Description: Quantity ordered for that product.
+Column Name: price | Data Type: DECIMAL(10,2) | Constraint: NOT NULL | Description: Price of the product at the time of order.
+Column Name: created_at | Data Type: TIMESTAMP | Constraint: DEFAULT CURRENT_TIMESTAMP | Description: Time the item was added to the order.
+
+
+4. TESTING - TEST CASES AND RESULTS
+
+The testing process was carried out to check whether the project works correctly for both the customer and admin modules. The main aim of testing was to identify errors in login, product management, cart handling, checkout, payment flow, and order updates. The testing was done using realistic use cases that match the normal flow of a retail e-commerce system.
+
+Test Case 1: User Registration. When a user enters a valid username, email, and password, the system successfully registers the account and stores the details in the database. Result: Pass.
+
+Test Case 2: Login with Correct Credentials. A registered user logs in with the correct email and password. The application grants access to the dashboard and allows the user to navigate protected pages. Result: Pass.
+
+Test Case 3: Login with Incorrect Password. If a user enters a wrong password, the system denies access and displays an error message. Result: Pass.
+
+Test Case 4: Add Product to Cart. A customer selects a product and adds it to the cart. The item appears in the cart with the correct quantity and total price. Result: Pass.
+
+Test Case 5: Cart Quantity Update. If the customer increases or decreases the number of items, the total amount updates automatically. Result: Pass.
+
+Test Case 6: Empty Cart Checkout. When a user tries to place an order without adding any product, the system blocks the action and shows an appropriate message. Result: Pass.
+
+Test Case 7: Product Stock Check. If the customer tries to order more items than the available stock, the system prevents the purchase and shows a stock warning. Result: Pass.
+
+Test Case 8: Order Placement. After entering delivery details and choosing a payment method, the order is created successfully and stored in the orders table along with the associated order items. Result: Pass.
+
+Test Case 9: Admin Product Update. The admin adds or updates a product with valid details and the new data is reflected on the product list. Result: Pass.
+
+Test Case 10: Order Status Update. The admin changes the status of an order from pending to processing or completed. The system updates the status correctly in the database. Result: Pass.
+
+Test Case 11: Cancelling an Order. If an order is cancelled, the system updates the status and restores the stock count for the relevant products. Result: Pass.
+
+Test Case 12: Payment Flow. A customer uses the Razorpay test mode or payment options available in the project. The payment status updates correctly based on the transaction result. Result: Pass.
+
+These tests confirm that the main features of the project work in a stable manner and that the application can support a realistic online shoe shopping workflow.
+
+
+5. CONCLUSION AND FUTURE SCOPE
+
+This project was developed to solve the problem of manual footwear shopping by creating a simple and efficient online store. It gives customers the ability to browse products, choose categories, add items to the cart, save products in a wishlist, place orders, and track their shopping activity. At the same time, it also gives the admin the ability to manage products and handle order-related operations more effectively than manual record keeping. The project is practical, easy to use, and suitable for a student-level e-commerce application.
+
+The system is not only limited to basic shopping features; it also creates a strong base for future development. In the future, the project can be improved by adding real payment gateway integration with live Razorpay keys, product reviews and ratings, discount coupons, promotional offers, delivery tracking, order history filters, and advanced admin reports. The website can also be expanded with search suggestions, wishlist sharing, user notifications, and a mobile-friendly interface. These improvements would make the platform more professional and closer to a real online retail store.
+
+
+6. ACKNOWLEDGEMENT
+
+I would like to express my sincere gratitude to my project guide and faculty members for their support, guidance, and encouragement during the development of this project. Their suggestions and feedback helped me understand the practical aspects of web development, database design, and project documentation. I am also thankful to my classmates and family for their continuous support and motivation throughout the work.
+
+This project was a valuable learning experience because it allowed me to combine front-end design, backend logic, and database management into a complete web application. I am thankful for the opportunity to work on this project and to see how a real e-commerce system functions in practice.
+
+
+7. SUMMARY OF THE PROJECT
+
+The Fashion with Footwear project is a complete online shopping website focused on selling footwear products. It includes both customer and admin functionalities and is designed to provide a simple digital solution for product selling and order management. The project uses PHP and MySQL to manage the application logic and database, while HTML, CSS, Bootstrap, and JavaScript make the interface user-friendly and responsive. The combination of these technologies helps the project work smoothly in a local environment and provides a realistic foundation for future online business systems.

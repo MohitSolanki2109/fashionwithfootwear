@@ -1,0 +1,14 @@
+# Environment and local configuration
+.env
+.env.*
+
+# Runtime and generated files
+uploads/
+*.log
+*.zip
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
