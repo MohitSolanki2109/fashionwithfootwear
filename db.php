@@ -1,10 +1,10 @@
 <?php
 declare(strict_types=1);
 
-$host    = getenv('DB_HOST') ?: 'localhost';
-$db      = getenv('DB_NAME') ?: 'ecommerce';
-$user    = getenv('DB_USER') ?: 'root';
-$pass    = getenv('DB_PASSWORD') ?: '';
+$host    = 'localhost';
+$db      = 'ecommerce';
+$user    = 'root'; // update to match your local credentials
+$pass    = '';     // update to match your local credentials
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host={$host};dbname={$db};charset={$charset}";
